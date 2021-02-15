@@ -18,7 +18,6 @@ Il permet de repérer les erreurs dès la compilation évitant ainsi de s’en a
 
 |  | Javascript | Typescript |
 | --- | --- | --- |
-|  |  |  |
 | Type de langage | De script | Orienté objet |
 | Typage | Non | Oui |
 | Execution | Côté client | Côté client et serveur |
